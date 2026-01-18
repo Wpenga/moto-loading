@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "title": "Master Your Motorcycle License Exam",
+    "subtitle": "Practice, learn, and pass with confidence. The comprehensive platform for motorcycle license exam preparation.",
+    "startFree": "Start Free Trial",
+    "watchDemo": "Watch Demo"
+  },
+  "core": {
+    "practice": {
+      "title": "Practice Questions",
+      "desc": "Interactive exercises covering all exam scenarios and traffic rules."
+    },
+    "mockTest": {
+      "title": "Mock Exams",
+      "desc": "Real timed exams that mimic the actual exam format."
+    },
+    "videos": {
+      "title": "Tutorial Videos",
+      "desc": "Expert explained riding techniques and safety tutorial videos."
+    },
+    "schools": {
+      "title": "Nearby Schools",
+      "desc": "Find certified driving schools and instructors in your area."
+    }
+  },
+  "features": {
+    "title": "Everything You Need to Pass",
+    "subtitle": "Comprehensive tools and resources designed to help you pass on your first try.",
+    "materials": {
+      "title": "Study Materials",
+      "desc": "Access official handbooks, traffic regulations, and safety guides curated for your region."
+    },
+    "progress": {
+      "title": "Progress Tracking",
+      "desc": "Monitor your improvement with detailed analytics and performance reports."
+    },
+    "community": {
+      "title": "Community Support",
+      "desc": "Join forums to share tips, ask questions, and learn from others."
+    },
+    "safety": {
+      "title": "Safety Focus",
+      "desc": "Emphasis on defensive riding techniques and road safety best practices."
+    },
+    "feedback": {
+      "title": "Instant Feedback",
+      "desc": "Get explanations for each question immediately to better understand concepts."
+    },
+    "expert": {
+      "title": "Expert Content",
+      "desc": "Questions and content reviewed by certified riding instructors."
+    }
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Choose a plan that fits your learning needs and schedule.",
+    "basic": {
+      "title": "Basic",
+      "price": "$9",
+      "period": "/mo",
+      "feature1": "50 practice questions",
+      "feature2": "2 mock exams",
+      "feature3": "Basic progress tracking"
+    },
+    "pro": {
+      "title": "Pro",
+      "price": "$19",
+      "period": "/mo",
+      "popular": "Most Popular",
+      "feature1": "Unlimited practice questions",
+      "feature2": "10 mock exams",
+      "feature3": "Video tutorials",
+      "feature4": "Advanced analytics"
+    },
+    "premium": {
+      "title": "Premium",
+      "price": "$39",
+      "period": "/mo",
+      "feature1": "All Pro features",
+      "feature2": "One-on-one instructor coaching",
+      "feature3": "School finder",
+      "feature4": "Priority support"
+    }
+  },
+  "trust": {
+    "title": "Trusted by Learners",
+    "subtitle": "Join thousands of confident test-takers",
+    "learners": "50K+ Active Learners",
+    "passRate": "95% Pass Rate",
+    "rating": "4.9 User Rating"
+  },
+  "cta": {
+    "title": "Ready to Pass Your Exam?",
+    "subtitle": "Start your free trial today. No credit card required.",
+    "button": "Start Free Trial"
+  },
+  "footer": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Us",
+    "copyright": "© 2026 MotoPrep. All rights reserved."
+  }
+}

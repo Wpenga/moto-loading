@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "features": "功能特点",
+    "pricing": "价格",
+    "getStarted": "开始使用"
+  },
+  "hero": {
+    "title": "掌握摩托车驾驶考试",
+    "subtitle": "练习、学习，自信通过。摩托车驾驶考试准备的综合性平台。",
+    "startFree": "开始免费试用",
+    "watchDemo": "观看演示"
+  },
+  "core": {
+    "practice": {
+      "title": "练习题",
+      "desc": "涵盖所有考试场景和交通规则的互动练习。"
+    },
+    "mockTest": {
+      "title": "模拟考试",
+      "desc": "模仿实际考试格式的真实限时考试。"
+    },
+    "videos": {
+      "title": "教学视频",
+      "desc": "专家讲解的骑行技巧和安全教程视频。"
+    },
+    "schools": {
+      "title": "附近驾校",
+      "desc": "在您所在地区寻找认证的驾校和教练。"
+    }
+  },
+  "features": {
+    "title": "通过考试所需的一切",
+    "subtitle": "专为帮助您首次通过考试而设计的综合工具和资源。",
+    "materials": {
+      "title": "学习资料",
+      "desc": "访问为您的地区整理的官方手册、交通法规和安全指南。"
+    },
+    "progress": {
+      "title": "进度跟踪",
+      "desc": "通过详细的分析和性能报告监控您的进步。"
+    },
+    "community": {
+      "title": "社区支持",
+      "desc": "加入论坛分享技巧、提问并向他人学习。"
+    },
+    "safety": {
+      "title": "安全重点",
+      "desc": "强调防御性骑行技术和道路安全最佳实践。"
+    },
+    "feedback": {
+      "title": "即时反馈",
+      "desc": "立即获取每个问题的解释，更好地理解概念。"
+    },
+    "expert": {
+      "title": "专家内容",
+      "desc": "题目和内容经过认证骑行教练审核。"
+    }
+  },
+  "pricing": {
+    "title": "简单透明的价格",
+    "subtitle": "选择适合您学习需求和时间安排的计划。",
+    "basic": {
+      "title": "基础版",
+      "price": "¥59",
+      "period": "/月",
+      "feature1": "50 道练习题",
+      "feature2": "2 次模拟考试",
+      "feature3": "基础进度跟踪"
+    },
+    "pro": {
+      "title": "专业版",
+      "price": "¥119",
+      "period": "/月",
+      "popular": "最受欢迎",
+      "feature1": "无限练习题",
+      "feature2": "10 次模拟考试",
+      "feature3": "视频教程",
+      "feature4": "高级分析"
+    },
+    "premium": {
+      "title": "高级版",
+      "price": "¥239",
+      "period": "/月",
+      "feature1": "专业版所有功能",
+      "feature2": "一对一教练指导",
+      "feature3": "驾校查找",
+      "feature4": "优先支持"
+    }
+  },
+  "trust": {
+    "title": "学员信赖的选择",
+    "subtitle": "加入数万名自信通过考试的学员",
+    "learners": "50K+ 活跃学员",
+    "passRate": "95% 通过率",
+    "rating": "4.9 用户评分"
+  },
+  "cta": {
+    "title": "准备好通过考试了吗？",
+    "subtitle": "立即开始免费试用。无需信用卡。",
+    "button": "开始免费试用"
+  },
+  "footer": {
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "contact": "联系我们",
+    "copyright": "© 2026 MotoPrep. 保留所有权利。"
+  }
+}
